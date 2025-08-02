@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.MenuButton?>
+<?import javafx.scene.control.MenuItem?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.layout.AnchorPane?>
+
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.demo1.TotalSalary">
+   <children>
+      <MenuButton fx:id="club_list" layoutX="122.0" layoutY="87.0" mnemonicParsing="false" text="Select a Club:">
+        <items>
+          <MenuItem mnemonicParsing="false" text="Action 1" />
+          <MenuItem mnemonicParsing="false" text="Action 2" />
+        </items>
+      </MenuButton>
+      <TextArea fx:id="diplay" layoutX="125.0" layoutY="121.0" prefHeight="200.0" prefWidth="377.0" />
+      <Button fx:id="back" layoutX="451.0" layoutY="329.0" mnemonicParsing="false" onAction="#back_clicked" text="Back" />
+   </children>
+</AnchorPane>

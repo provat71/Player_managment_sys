@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.MenuButton?>
+<?import javafx.scene.control.MenuItem?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.layout.AnchorPane?>
+
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.demo1.ByPosition">
+   <children>
+      <MenuButton fx:id="Country_list" layoutX="114.0" layoutY="76.0" mnemonicParsing="false" text="Select a Country">
+        <items>
+          <MenuItem mnemonicParsing="false" text="Action 1" />
+          <MenuItem mnemonicParsing="false" text="Action 2" />
+        </items>
+      </MenuButton>
+      <MenuButton fx:id="club_list" layoutX="292.0" layoutY="76.0" mnemonicParsing="false" text="Select a Club">
+        <items>
+          <MenuItem mnemonicParsing="false" text="Action 1" />
+          <MenuItem mnemonicParsing="false" text="Action 2" />
+        </items>
+      </MenuButton>
+      <Button fx:id="search" layoutX="444.0" layoutY="76.0" mnemonicParsing="false" onAction="#search_clicked" text="Search" />
+      <Button fx:id="back" layoutX="444.0" layoutY="334.0" mnemonicParsing="false" onAction="#back_clicked" text="Back" />
+      <TextArea fx:id="diplay" layoutX="112.0" layoutY="117.0" prefHeight="200.0" prefWidth="386.0" />
+   </children>
+</AnchorPane>

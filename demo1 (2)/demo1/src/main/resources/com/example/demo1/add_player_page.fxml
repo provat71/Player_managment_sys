@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.MenuButton?>
+<?import javafx.scene.control.MenuItem?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.demo1.AddPlayerPage">
+   <children>
+      <TextField fx:id="name" layoutX="165.0" layoutY="58.0" />
+      <TextField fx:id="country" layoutX="165.0" layoutY="90.0" />
+      <TextField fx:id="age" layoutX="165.0" layoutY="122.0" />
+      <TextField fx:id="height" layoutX="165.0" layoutY="154.0" />
+      <TextField fx:id="jersy_num" layoutX="165.0" layoutY="187.0" />
+      <TextField fx:id="salary" layoutX="166.0" layoutY="223.0" />
+      <Label layoutX="44.0" layoutY="62.0" prefHeight="18.0" prefWidth="110.0" text="Enter PLayer Name:" />
+      <Label layoutX="44.0" layoutY="94.0" prefHeight="18.0" prefWidth="101.0" text="Enter Country:" />
+      <Label layoutX="50.0" layoutY="126.0" prefHeight="18.0" prefWidth="102.0" text="Enter Age:" />
+      <Label layoutX="46.0" layoutY="158.0" prefHeight="18.0" prefWidth="102.0" text="Enter Height:" />
+      <Label layoutX="50.0" layoutY="192.0" prefHeight="18.0" prefWidth="102.0" text="Enter Jersy num:" />
+      <Label layoutX="38.0" layoutY="227.0" prefHeight="18.0" prefWidth="110.0" text="Enter  Weekly Salary:" />
+      <MenuButton fx:id="club_list" layoutX="164.0" layoutY="255.0" mnemonicParsing="false" prefHeight="26.0" prefWidth="150.0" text="Club name">
+        <items>
+          <MenuItem mnemonicParsing="false" text="Action 1" />
+          <MenuItem mnemonicParsing="false" text="Action 2" />
+        </items>
+      </MenuButton>
+      <MenuButton fx:id="position" layoutX="165.0" layoutY="288.0" mnemonicParsing="false" prefHeight="26.0" prefWidth="150.0" text="Position">
+        <items>
+          <MenuItem mnemonicParsing="false" text="Action 1" />
+          <MenuItem mnemonicParsing="false" text="Action 2" />
+        </items>
+      </MenuButton>
+      <Label layoutX="48.0" layoutY="260.0" prefHeight="18.0" prefWidth="102.0" text="Select a Club:" />
+      <Label layoutX="41.0" layoutY="293.0" prefHeight="18.0" prefWidth="110.0" text="Select a Position: " />
+      <Button fx:id="add_player" layoutX="385.0" layoutY="289.0" mnemonicParsing="false" onAction="#add_clicked" text="Add" />
+      <Button fx:id="back" layoutX="493.0" layoutY="289.0" mnemonicParsing="false" onAction="#back_clicked" text="Back" />
+   </children>
+</AnchorPane>

@@ -1,0 +1,10 @@
+Mumbai Indians,a
+Punjab Kings,a
+Lucknow Super Giants,a
+Sunrisers Hyderabad,a
+Delhi Capitals,a
+Rajasthan Royals,a
+Gujarat Titans,a
+Royal Challengers Bangalore,a
+Kolkata Knight Riders,a
+Chennai Super Kings,a

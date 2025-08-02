@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.demo1.ClubOptionPage">
+   <children>
+      <Label layoutX="204.0" layoutY="51.0" prefHeight="18.0" prefWidth="202.0" text="Club Searching Option" />
+      <Button fx:id="maxsalary" focusTraversable="false" layoutX="381.0" layoutY="113.0" mnemonicParsing="false" onAction="#maxsalarybotton" prefHeight="26.0" prefWidth="111.0" text="Max Salary" />
+      <Button fx:id="maxage" focusTraversable="false" layoutX="383.0" layoutY="155.0" mnemonicParsing="false" onAction="#maxagebotton" prefHeight="26.0" prefWidth="111.0" text="Max age" />
+      <Button fx:id="maxheight" focusTraversable="false" layoutX="381.0" layoutY="200.0" mnemonicParsing="false" onAction="#maxheightbotton" prefHeight="26.0" prefWidth="111.0" text="Max Height" />
+      <Button fx:id="totalsalary" focusTraversable="false" layoutX="381.0" layoutY="248.0" mnemonicParsing="false" onAction="#totalsalarybotton" text="Total Yearly salary" />
+      <Button fx:id="back" focusTraversable="false" layoutX="68.0" layoutY="308.0" mnemonicParsing="false" onAction="#back_clicked" text="Back" />
+   </children>
+</AnchorPane>

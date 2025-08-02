@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.demo1.MainMenu">
+   <children>
+      <Button fx:id="seach_player_4option" focusTraversable="false" layoutX="448.0" layoutY="153.0" mnemonicParsing="false" onAction="#go_to_search_option" text="Search  Player" />
+      <Button fx:id="search_club_options" focusTraversable="false" layoutX="448.0" layoutY="186.0" mnemonicParsing="false" onAction="#go_to_search_club_page" prefHeight="26.0" prefWidth="90.0" text="Search Clubs" />
+      <Button fx:id="Add_player" focusTraversable="false" layoutX="448.0" layoutY="220.0" mnemonicParsing="false" onAction="#Add_player_page" prefHeight="26.0" prefWidth="90.0" text="Add player" />
+      <Label layoutX="207.0" layoutY="14.0" prefHeight="114.0" prefWidth="186.0" text="PLayer Database System" />
+      <Button fx:id="Club_login" layoutX="448.0" focusTraversable="false" layoutY="265.0" mnemonicParsing="false" onAction="#login_clicked" prefHeight="26.0" prefWidth="90.0" text="Club  Login" />
+   </children>
+</AnchorPane>
